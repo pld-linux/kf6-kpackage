@@ -1,18 +1,18 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeframever	6.32
+%define		kdeframever	6.33
 %define		qtver		5.15.2
 %define		kfname		kpackage
 
 Summary:	Library to load and install packages as plugins
 Name:		kf6-%{kfname}
-Version:	6.32.0
+Version:	6.33.0
 Release:	1
 License:	LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/frameworks/%{kdeframever}/%{kfname}-%{version}.tar.xz
-# Source0-md5:	f1cd8814c3f637a5ce49125b2076cd2a
+# Source0-md5:	7fea0ef6c70a4675fff96666bfa43ed5
 Patch0:		metadata.patch
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
@@ -102,19 +102,20 @@ rm -rf $RPM_BUILD_ROOT
 %dir %{_libdir}/qt6/plugins/kpackage
 %dir %{_libdir}/qt6/plugins/kpackage/packagestructure
 %{_mandir}/man1/kpackagetool6.1*
-%lang(ca) %{_mandir}/ca/man1/kpackagetool6.1*
-%lang(es) %{_mandir}/es/man1/kpackagetool6.1*
-%lang(it) %{_mandir}/it/man1/kpackagetool6.1*
-%lang(nl) %{_mandir}/nl/man1/kpackagetool6.1*
-%lang(pt_BR) %{_mandir}/pt_BR/man1/kpackagetool6.1*
-%lang(ru) %{_mandir}/ru/man1/kpackagetool6.1*
-%lang(sl) %{_mandir}/sl/man1/kpackagetool6.1*
-%lang(uk) %{_mandir}/uk/man1/kpackagetool6.1*
-%lang(fr) %{_mandir}/fr/man1/kpackagetool6.1*
+%{_mandir}/ar/man1/kpackagetool6.1*
+%{_mandir}/ca/man1/kpackagetool6.1*
+%{_mandir}/es/man1/kpackagetool6.1*
+%{_mandir}/it/man1/kpackagetool6.1*
+%{_mandir}/nl/man1/kpackagetool6.1*
+%{_mandir}/pt_BR/man1/kpackagetool6.1*
+%{_mandir}/ru/man1/kpackagetool6.1*
+%{_mandir}/sl/man1/kpackagetool6.1*
+%{_mandir}/uk/man1/kpackagetool6.1*
+%{_mandir}/fr/man1/kpackagetool6.1*
+%{_mandir}/tr/man1/kpackagetool6.1*
+%{_mandir}/ca@valencia/man1/kpackagetool6.1*
+%{_mandir}/de/man1/kpackagetool6.1*
 %{_datadir}/qlogging-categories6/kpackage.renamecategories
-%lang(tr) %{_mandir}/tr/man1/kpackagetool6.1*
-%lang(ca@valencia) %{_mandir}/ca@valencia/man1/kpackagetool6.1*
-%lang(de) %{_mandir}/de/man1/kpackagetool6.1*
 
 %files devel
 %defattr(644,root,root,755)
